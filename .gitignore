@@ -1,0 +1,4 @@
+data/
+fraud_model.pkl
+.ipynb_checkpoints/
+__pycache__/
